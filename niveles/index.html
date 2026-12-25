@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- Autor: Raúl Eduardo Palmero · Creador: Raúl Eduardo Palmero · Productor: REPAL Lab · Copyright: © 2026 Raúl Eduardo Palmero · REPAL Lab -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REPAL Lab · Los 4 niveles desde cero</title>
+<meta name="description" content="REPAL Lab en cuatro niveles: demo de un archivo, landing premium, sitio multipágina y experiencia WebGL. Datos y precios reales.">
+<style>
+:root{--tinta:#101014;--papel:#f5f3ee;--lima:#c6f24e;--violeta:#6c4cf1;--gris:#55565e}
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,sans-serif;background:var(--tinta);color:var(--papel)}
+main{max-width:980px;margin:auto;padding:56px 22px 80px}
+.logo{font:900 1.1rem system-ui}.logo b{background:var(--lima);color:var(--tinta);padding:2px 8px;border-radius:6px}
+h1{font-size:clamp(2.6rem,11vw,5.5rem);line-height:.96;letter-spacing:-.04em;margin-top:28px}
+.lead{line-height:1.65;color:#d8d5cc;max-width:42rem;margin-top:18px;font-size:1.05rem}
+.niveles{display:grid;gap:16px;margin-top:42px}
+.nivel{display:block;text-decoration:none;color:var(--tinta);background:var(--papel);border-radius:22px;padding:26px}
+.nivel small{font:800 11px system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--violeta)}
+.nivel h2{font-size:clamp(1.7rem,7vw,2.6rem);letter-spacing:-.03em;margin-top:8px}
+.nivel p{line-height:1.6;color:#33343b;margin-top:10px}
+.nivel .ir{display:inline-block;margin-top:16px;font-weight:800}
+.datos{margin-top:44px;border:1px solid #33343b;border-radius:22px;padding:26px;line-height:1.7;color:#d8d5cc}
+.datos h2{color:var(--papel);font-size:1.6rem;margin-bottom:12px}
+.datos b{color:var(--lima)}
+footer{margin-top:40px;color:var(--gris);font-size:.9rem;line-height:1.6}
+@media(min-width:900px){.niveles{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+  <span class="logo">REPAL <b>LAB</b></span>
+  <h1>Los 4 niveles, desde cero</h1>
+  <p class="lead">La misma agencia en cuatro niveles de construcción, con identidad nueva y datos completos. Toca cada nivel para verlo funcionando, no en captura.</p>
+
+  <nav class="niveles" aria-label="Niveles">
+    <a class="nivel" href="nivel-0/"><small>Nivel 0 · Un archivo</small><h2>Demo por salas</h2>
+      <p>Entrada, giros, paquetes con cotizador en vivo —total con IVA, anticipo y primer año— y cierre a WhatsApp. Funciona sin internet.</p>
+      <span class="ir">Abrir Nivel 0 →</span></a>
+    <a class="nivel" href="nivel-1/"><small>Nivel 1 · Landing premium</small><h2>Campaña precio fundador</h2>
+      <p>Scroll con inercia, titular que se revela, parallax y marquesina. Precios completos, proceso y cierre para los primeros 3 clientes.</p>
+      <span class="ir">Abrir Nivel 1 →</span></a>
+    <a class="nivel" href="nivel-2/"><small>Nivel 2 · Sitio Next.js</small><h2>Multipágina sin WebGL</h2>
+      <p>Inicio, paquetes, proceso, guía con artículo y versión en inglés, cada ruta con su título para Google y cortina entre páginas.</p>
+      <span class="ir">Abrir Nivel 2 →</span></a>
+    <a class="nivel" href="nivel-3/"><small>Nivel 3 · WebGL</small><h2>Experiencia líquida</h2>
+      <p>En computadora las imágenes se deforman con el scroll y el mouse; en tu celular entra la versión ligera y rápida.</p>
+      <span class="ir">Abrir Nivel 3 →</span></a>
+  </nav>
+
+  <section class="datos">
+    <h2>Datos completos de REPAL Lab</h2>
+    <p><b>Qué hacemos:</b> páginas web para negocios locales de Los Mochis. Primero ves tu demo, después decides.</p>
+    <p><b>Precio fundador</b> (primeros 3 clientes con anticipo): Esencial <b>$2,308.40</b>, Crecimiento <b>$5,208.40</b> y Premium <b>$8,688.40</b>, totales con IVA. Después: $2,900 / $5,900 / $9,900 más IVA.</p>
+    <p><b>Alcance:</b> Esencial 1 página hasta 6 secciones, 3–5 días hábiles · Crecimiento hasta 10 secciones y catálogo de 20, 5–7 días · Premium modular, catálogo de 40 y capacitación, 7–10 días.</p>
+    <p><b>Condiciones:</b> pago 50/50, mensualidad opcional $399 / $899 / $1,499 + IVA sin plazo forzoso, dominio y hosting aparte a tu nombre (aprox. $450 el primer año).</p>
+    <p><b>No hacemos:</b> tienda con pagos, apps, chatbots 24/7, publicidad pagada ni garantías de ventas o posición en Google.</p>
+    <p><b>Horario:</b> lun–vie 9:00–18:00, sáb 9:00–14:00 · <b>Facebook:</b> @repallab · Contacto por el botón de WhatsApp de cada nivel.</p>
+  </section>
+
+  <footer>Exploración desde cero para juzgar los niveles; no sustituye la página oficial de REPAL Lab.</footer>
+</main>
+</body>
+</html>

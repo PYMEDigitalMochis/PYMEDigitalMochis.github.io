@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Autor: Raúl Eduardo Palmero · Creador: Raúl Eduardo Palmero · Productor: REPAL Lab · Copyright: © 2026 Raúl Eduardo Palmero · REPAL Lab -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REPAL Lab · Nivel 0 — Páginas web para negocios de Los Mochis</title>
+<meta name="description" content="Primero ves tu demo, después decides. Páginas web para negocios locales de Los Mochis.">
+<style>
+:root{--tinta:#101014;--papel:#f5f3ee;--lima:#c6f24e;--violeta:#6c4cf1;--gris:#55565e}
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,sans-serif;background:var(--papel);color:var(--tinta)}
+.badge{position:fixed;top:12px;left:12px;z-index:9;background:var(--tinta);color:var(--lima);padding:6px 12px;border-radius:999px;font:700 11px system-ui;letter-spacing:.08em}
+.salas{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100svh;scrollbar-width:none}
+.sala{min-width:100vw;scroll-snap-align:start;padding:64px 22px 92px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.fondo{position:absolute;inset:0}
+.f1{background:radial-gradient(circle at 82% 16%,var(--lima) 0 17vw,transparent 17.5vw),linear-gradient(155deg,#1b1b22,var(--tinta) 65%)}
+.f2{background:radial-gradient(circle at 12% 20%,var(--violeta) 0 15vw,transparent 15.5vw),linear-gradient(155deg,#f5f3ee,#e8e2d4)}
+.f3{background:radial-gradient(circle at 86% 78%,var(--lima) 0 14vw,transparent 14.5vw),linear-gradient(155deg,#241b4d,var(--violeta) 130%)}
+.f4{background:radial-gradient(circle at 16% 82%,var(--violeta) 0 13vw,transparent 13.5vw),linear-gradient(155deg,#1b1b22,var(--tinta) 65%)}
+.tarjeta{position:relative;background:rgba(245,243,238,.97);border-radius:22px;padding:24px;max-width:560px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.logo{font:900 1.05rem system-ui;letter-spacing:.04em}.logo b{background:var(--lima);padding:2px 8px;border-radius:6px}
+.etiqueta{font:800 11px system-ui;letter-spacing:.16em;text-transform:uppercase;color:var(--violeta)}
+h1,h2{font-size:clamp(2.1rem,9.5vw,3.8rem);line-height:.98;letter-spacing:-.03em;margin-top:10px}
+p{line-height:1.6;margin-top:12px;color:#33343b}
+.cubos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.cubo{border:2px solid var(--tinta);border-radius:16px;padding:16px;font-weight:800;background:#fff}
+.cubo small{display:block;font-weight:400;color:var(--gris);margin-top:5px;line-height:1.45}
+.paquetes{display:grid;gap:10px;margin-top:16px}
+.paquete{border:2px solid var(--tinta);border-radius:16px;padding:15px;background:#fff;cursor:pointer;text-align:left;font:inherit;width:100%}
+.paquete.activo{background:var(--lima)}
+.paquete b{font-size:1.05rem}.paquete span{display:block;color:#33343b;margin-top:4px;line-height:1.45;font-size:.92rem}
+label{font-weight:700;font-size:.9rem;display:block;margin-top:14px}
+select{width:100%;padding:13px;border:2px solid var(--tinta);border-radius:12px;font:1rem system-ui;margin-top:6px;background:#fff}
+.cta{display:block;text-align:center;width:100%;margin-top:18px;padding:17px;border:0;border-radius:999px;background:var(--tinta);color:var(--lima);font:800 1rem system-ui;cursor:pointer;text-decoration:none}
+#resumen{margin-top:14px;font-weight:700;line-height:1.55}
+.nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:9}
+.nav a{width:34px;height:6px;border-radius:99px;background:rgba(16,16,20,.35)}
+:focus-visible{outline:3px solid var(--violeta);outline-offset:2px}
+@media(min-width:900px){.sala{padding:80px 8vw}.tarjeta{padding:36px}.paquetes{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="badge">NIVEL 0 · UN ARCHIVO · SIN INTERNET</div>
+<main class="salas">
+  <section class="sala" id="entrada"><div class="fondo f1"></div>
+    <div class="tarjeta"><span class="logo">REPAL <b>LAB</b></span>
+      <h1>Primero ves tu demo. Después decides.</h1>
+      <p>Páginas web para negocios locales de Los Mochis. Te mostramos cómo se vería la tuya antes de que pagues el anticipo. Desliza para recorrerla.</p>
+      <a class="cta" href="#paquetes">Ver paquetes</a></div>
+  </section>
+
+  <section class="sala" id="giros"><div class="fondo f2"></div>
+    <div class="tarjeta"><span class="etiqueta">Sala 02 · Para tu giro</span><h2>Una página pensada para vender lo tuyo</h2>
+      <div class="cubos">
+        <div class="cubo">Restaurantes<small>Menú, ubicación y pedidos por WhatsApp</small></div>
+        <div class="cubo">Clínicas<small>Servicios, horarios y citas</small></div>
+        <div class="cubo">Tiendas<small>Catálogo y apartados</small></div>
+        <div class="cubo">Servicios<small>Cotización en un toque</small></div>
+      </div>
+      <p>Cada demo se diseña desde tu negocio, no desde una plantilla recoloreada.</p></div>
+  </section>
+
+  <section class="sala" id="paquetes"><div class="fondo f3"></div>
+    <div class="tarjeta"><span class="etiqueta">Sala 03 · Paquetes fundador</span><h2>Elige y calcula</h2>
+      <div class="paquetes" role="group" aria-label="Paquetes">
+        <button class="paquete activo" data-nombre="Esencial" data-base="1990" data-total="2308.40"><b>Esencial</b><span>$1,990 + IVA = $2,308.40<br>1 página, hasta 6 secciones, 3–5 días hábiles</span></button>
+        <button class="paquete" data-nombre="Crecimiento" data-base="4490" data-total="5208.40"><b>Crecimiento</b><span>$4,490 + IVA = $5,208.40<br>Hasta 10 secciones y catálogo de 20, 5–7 días</span></button>
+        <button class="paquete" data-nombre="Premium" data-base="7490" data-total="8688.40"><b>Premium</b><span>$7,490 + IVA = $8,688.40<br>Modular, catálogo de 40 y capacitación, 7–10 días</span></button>
+      </div>
+      <label>Mensualidad opcional
+        <select id="mensual"><option value="0">Sin mensualidad</option><option value="399">Esencial $399 + IVA / mes</option><option value="899">Crecimiento $899 + IVA / mes</option><option value="1499">Premium $1,499 + IVA / mes</option></select></label>
+      <p id="resumen" aria-live="polite"></p>
+      <p style="font-size:.88rem">Precio fundador para los primeros 3 clientes con anticipo; después Esencial $2,900, Crecimiento $5,900 y Premium $9,900, más IVA. Pago 50/50. Dominio y hosting van aparte, a tu nombre: aprox. $450 el primer año.</p></div>
+  </section>
+
+  <section class="sala" id="cierre"><div class="fondo f4"></div>
+    <div class="tarjeta"><span class="etiqueta">Sala 04 · Cierre</span><h2>¿Vemos tu demo?</h2>
+      <p>Sin tienda con pagos, sin apps, sin promesas de ventas: una página clara que convierte visitas en mensajes. Lun–vie 9:00–18:00, sáb 9:00–14:00.</p>
+      <a class="cta" id="wa" href="#" target="_blank" rel="noopener">Pedir mi demo por WhatsApp</a>
+      <p style="font-size:.88rem">También estamos en Facebook como @repallab.</p></div>
+  </section>
+</main>
+<nav class="nav" aria-label="Salas">
+  <a href="#entrada" aria-label="Entrada"></a><a href="#giros" aria-label="Giros"></a>
+  <a href="#paquetes" aria-label="Paquetes"></a><a href="#cierre" aria-label="Cierre"></a>
+</nav>
+<script>
+const fmt=n=>n.toLocaleString('es-MX',{style:'currency',currency:'MXN'});
+let paquete=document.querySelector('.paquete.activo');
+function calcular(){
+  const base=+paquete.dataset.base,total=+paquete.dataset.total,mensual=+document.getElementById('mensual').value;
+  const primerAnio=(base+mensual*12)*1.16;
+  document.getElementById('resumen').textContent=
+    `${paquete.dataset.nombre}: total ${fmt(total)} con IVA. Anticipo 50%: ${fmt(total/2)}.`+
+    (mensual?` Con mensualidad, tu primer año suma ${fmt(primerAnio)} con IVA.`:' Sin mensualidad: pagas solo la página.');
+  const mensaje=`Hola REPAL Lab, quiero ver la demo para mi negocio. Me interesa el paquete ${paquete.dataset.nombre} (${fmt(total)} con IVA).`;
+  document.getElementById('wa').href='https://wa.me/526681622616?text='+encodeURIComponent(mensaje);
+}
+document.querySelectorAll('.paquete').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.paquete').forEach(x=>x.classList.remove('activo'));
+  b.classList.add('activo');paquete=b;calcular();
+});
+document.getElementById('mensual').onchange=calcular;
+calcular();
+</script>
+</body>
+</html>
