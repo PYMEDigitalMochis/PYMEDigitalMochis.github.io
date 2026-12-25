@@ -347,7 +347,7 @@ footer{padding:38px 0 28px}
  .door-facts div{border-top:1px solid rgba(234,244,242,.35);padding-top:10px}
  .door-facts dt{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua)}
  .door-facts dd{margin:3px 0 0;font-size:17px;line-height:1.45;color:var(--white)}
- .door-wa{display:block;text-decoration:none;cursor:pointer;margin-top:auto;background:#25D366;color:#FBFCFA;border:2px solid var(--deep);border-radius:999px;box-shadow:3px 3px 0 rgba(6,42,48,.35);padding:14px 18px;text-align:center;font-weight:800;font-size:17px}
+ .door-wa{display:block;text-decoration:none;cursor:pointer;margin-top:auto;background:#25D366;color:#062A30;border:2px solid var(--deep);border-radius:999px;box-shadow:3px 3px 0 rgba(6,42,48,.35);padding:14px 18px;text-align:center;font-weight:800;font-size:17px}
  .door-note{font-size:13px;line-height:1.45;color:var(--aqua)}
 }
 .nox-fab{width:auto;height:64px;border-radius:999px;padding:5px 18px 5px 5px;display:flex;align-items:center;gap:10px;background:var(--white);overflow:visible;font:inherit;cursor:pointer}
@@ -402,7 +402,7 @@ footer{padding:38px 0 28px}
  .door-facts div{border-top:1px solid rgba(234,244,242,.35);padding-top:9px}
  .door-facts dt{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua)}
  .door-facts dd{margin:3px 0 0;font-size:16px;line-height:1.45;color:var(--white)}
- .door-wa{display:block;text-decoration:none;cursor:pointer;background:#25D366;color:#FBFCFA;border:2px solid var(--deep);border-radius:999px;box-shadow:3px 3px 0 rgba(6,42,48,.35);padding:14px 16px;text-align:center;font-weight:800;font-size:16px}
+ .door-wa{display:block;text-decoration:none;cursor:pointer;background:#25D366;color:#062A30;border:2px solid var(--deep);border-radius:999px;box-shadow:3px 3px 0 rgba(6,42,48,.35);padding:14px 16px;text-align:center;font-weight:800;font-size:16px}
  .door-note{font-size:13px;line-height:1.5;color:var(--aqua)}
  .giro-info{gap:16px;margin-top:20px}
  .giro-info .card{padding:22px}
@@ -750,7 +750,7 @@ html[data-theme="dark"] .giro[aria-pressed="true"]:focus-visible{background:#FF9
 details:has(>summary:focus-visible){transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--sh)}
 summary:focus-visible{color:var(--accent-text);outline-offset:3px}
 .footer-nav a:focus-visible, .footer-packs a:focus-visible{color:var(--coral);transform:translateX(2px)}
-button.hero-side:focus-visible{outline:none}
+button.hero-side:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:18px}
 button.hero-side:focus-visible .speech{background:var(--tint);transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--sh);outline:3px solid var(--focus);outline-offset:3px}
 .nox-fab.show:focus-visible{translate:-1px -1px;background:var(--tint);box-shadow:7px 7px 0 var(--sh)}
 .back-top.show:focus-visible{translate:-1px -1px;background:var(--coral);color:var(--deep);box-shadow:6px 6px 0 var(--sh)}
@@ -1078,7 +1078,17 @@ a.cta,a.wa-pill,a.door-wa,button.giro,button.theme-btn{transition:transform .08s
 a.cta:active,a.wa-pill:active,a.door-wa:active,button.giro:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sh)!important}
 }
 </style>
-<style id="sora400-mas1">p,li{font-size:15px}.lede{font-size:16px}.pack ul{font-size:14px}.card p{font-size:16.5px}@media(min-width:900px){p,li{font-size:17px}.lede{font-size:18px}.pack ul{font-size:16px}.card p{font-size:18px}}</style></head>
+<style id="sora400-mas1">p,li{font-size:15px}.lede{font-size:16px}.pack ul{font-size:14px}.card p{font-size:16.5px}@media(min-width:900px){p,li{font-size:17px}.lede{font-size:18px}.pack ul{font-size:16px}.card p{font-size:18px}}</style>
+<style>
+/* Corrección Nivel 6: zoom 200% sin desborde */
+@media (max-width:320px){
+ .packs,#demo .steps,.steps{grid-template-columns:1fr!important}
+ #demo .steps{display:grid;overflow:visible}
+ .pack,.step{min-width:0;max-width:100%}
+ header .brand-name{display:none}
+}
+</style>
+</head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="icono-whatsapp" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol></defs></svg><a class="skip-link" href="#contenido">Saltar al Contenido</a>
 <header><div class="wrap hbar"><div class="nox-mini"><div class="nox-img" role="img" aria-label="Nox, el Búho Azul de REPAL Lab"></div></div>
 <div><div class="brand"><span class="brand-name">REPAL</span><span class="brand-lab">LAB</span></div></div>
@@ -1223,7 +1233,7 @@ function updateConfig(){
  document.getElementById("sumAnt").textContent=p.anticipo;
  document.getElementById("sumMon").textContent=withMon?p.mensualTotal+" IVA incluido/mes":"Sin Plan";
  document.getElementById("monthlyHint").textContent=p.nombre+": "+p.mensualTotal+" IVA incluido/mes · sin plazo forzoso";
- var msg="Hola REPAL Lab, armé mi paquete: "+p.nombre+", "+p.total+" IVA incluido+", anticipo "+p.anticipo+(withMon?", con plan mensual "+p.mensualTotal+" IVA incluido/mes.":", sin plan mensual.");
+ var msg="Hola REPAL Lab, armé mi paquete: "+p.nombre+", "+p.total+" IVA incluido, anticipo "+p.anticipo+(withMon?", con plan mensual "+p.mensualTotal+" IVA incluido/mes.":", sin plan mensual.");
  document.getElementById("sumWa").href=waREPAL(msg);
 }
 document.getElementById("configForm").addEventListener("change",updateConfig);
@@ -1288,7 +1298,7 @@ updateConfig();
   else if(c==='Precios'){
    covered[c]=true;
    var g2=GIROCHAT[covered.giro],pk2=paqueteREPAL(g2.packId);
-   addMsg(ben('sabes la inversión completa desde el inicio, sin letra chica.')+'<br>Para tu Giro, <strong>'+pk2.nombre+'</strong> en Precio de Apertura: '+<strong>'+pk2.total+' IVA incluido</strong>. Empiezas con Anticipo de '+pk2.anticipo+' y el resto al entregar. Es para los primeros 3 Clientes con Anticipo. Dominio y Hospedaje van a tu nombre, aparte: aprox. '+fmtPrecio(REPAL.dominio.primerAno,0)+' el primer año.'+cta('pide tu Demo por WhatsApp; si te convence, apartas ese Precio con el Anticipo. Verla no te cuesta.'),false,true);
+   addMsg(ben('sabes la inversión completa desde el inicio, sin letra chica.')+'<br>Para tu Giro, <strong>'+pk2.nombre+'</strong> en Precio de Apertura: <strong>'+pk2.total+' IVA incluido</strong>. Empiezas con Anticipo de '+pk2.anticipo+' y el resto al entregar. Es para los primeros 3 Clientes con Anticipo. Dominio y Hospedaje van a tu nombre, aparte: aprox. '+fmtPrecio(REPAL.dominio.primerAno,0)+' el primer año.'+cta('pide tu Demo por WhatsApp; si te convence, apartas ese Precio con el Anticipo. Verla no te cuesta.'),false,true);
    nextChips();
   }
   else if(c==='¿Cómo Es la Demo?'){
@@ -1300,7 +1310,7 @@ updateConfig();
   else if(c==='Plan Mensual'){
    covered[c]=true;
    var g4=GIROCHAT[covered.giro],pk4=paqueteREPAL(g4.packId);
-   addMsg(ben('tu Página queda cuidada y actualizada sin que tú persigas cambios.')+'<br>Con '+pk4.nombre+' es <strong>Opcional</strong>: '+pk4.mensualTotal+' IVA incluido+'/mes, sin plazo forzoso y cancelable con aviso escrito de 15 días. Incluye '+MON_INCLUYE[g4.packId]+'. No incluye rediseños ni secciones nuevas, Tienda con pagos en línea, publicidad pagada ni soporte 24/7; eso se cotiza aparte si lo necesitas. Tu Página es tuya aunque no lo tomes.'+cta('empieza por tu Demo; el Plan Mensual lo decides después, ya con tu Página vista.'),false,true);
+   addMsg(ben('tu Página queda cuidada y actualizada sin que tú persigas cambios.')+'<br>Con '+pk4.nombre+' es <strong>Opcional</strong>: '+pk4.mensualTotal+' IVA incluido/mes, sin plazo forzoso y cancelable con aviso escrito de 15 días. Incluye '+MON_INCLUYE[g4.packId]+'. No incluye rediseños ni secciones nuevas, Tienda con pagos en línea, publicidad pagada ni soporte 24/7; eso se cotiza aparte si lo necesitas. Tu Página es tuya aunque no lo tomes.'+cta('empieza por tu Demo; el Plan Mensual lo decides después, ya con tu Página vista.'),false,true);
    nextChips();
   }
   
