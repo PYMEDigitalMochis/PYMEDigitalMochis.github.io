@@ -1,7 +1,7 @@
-:HL["/assets/static/chunks/0o3vp6025eye0.css","style"]
+:HL["/assets/static/chunks/1bam7ofp6z56d.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap","style"]
 :HL["/repal-lab-lockup-negativo.svg","image"]
 :HL["/nox-avatar.svg","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"en","h":64,"c":"$Q2"}]]
-0:{"b":"nMWSOlFCVFGoTx5JyXKr0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"6-GFheeGo61vhzWEaTjlH","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
