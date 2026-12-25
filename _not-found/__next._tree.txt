@@ -1,0 +1,6 @@
+:HL["/assets/static/chunks/405jfcya9rj12.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap","style"]
+:HL["/repal-lab-lockup-negativo.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"HxMWvmyDAQIupF0KltFoq","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
