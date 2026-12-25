@@ -1,7 +1,7 @@
-:HL["/vitrina-nivel-2/assets/static/chunks/28c65vvvx6o30.css","style"]
+:HL["/vitrina-nivel-2/assets/static/chunks/09l85mjt4fzdo.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap","style"]
 :HL["/vitrina-nivel-2/repal-lab-lockup-negativo.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"vista-previa-antes-de-pagar","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":64,"c":"$Q2"}]]
-0:{"b":"7vjPZ3wKpLi91M_MwBvUu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Bdz_OwtFZv6wU482O9k_P","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
