@@ -6,7 +6,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>REPAL Lab — Tu Negocio, Presentado como una Empresa Grande</title>
-<meta name="description" content="Páginas web profesionales para Negocios de Los Mochis. Tu Demo antes de decidir. Precios de Apertura más IVA, con Total y Anticipo claros.">
+<meta name="description" content="Páginas web profesionales para Negocios de Los Mochis. Tu Demo antes de decidir. Precios de Apertura cerrados, IVA incluido, con Anticipo claro.">
 <meta name="author" content="REPAL Lab">
 <meta name="copyright" content="© 2026 REPAL Lab">
 <meta name="creator" content="REPAL Lab">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="REPAL Lab">
 <meta property="og:title" content="REPAL Lab — Tu Negocio, Presentado como una Empresa Grande">
-<meta property="og:description" content="Páginas web profesionales para Negocios de Los Mochis. Tu Demo antes de decidir. Precios de Apertura más IVA, con Total y Anticipo claros.">
+<meta property="og:description" content="Páginas web profesionales para Negocios de Los Mochis. Tu Demo antes de decidir. Precios de Apertura cerrados, IVA incluido, con Anticipo claro.">
 <meta property="og:url" content="https://pymedigitalmochis.github.io/">
 <meta property="og:image" content="https://pymedigitalmochis.github.io/og-repal-lab.png">
 <meta property="og:image:width" content="1200">
@@ -1032,17 +1032,17 @@ var REPAL={
  iva:0.16,
  dominio:{primerAno:450,renovacion:'$950–$1,050'},
  paquetes:{
-  esencial:{nombre:'Esencial',base:1990,mensual:399},
-  crecimiento:{nombre:'Crecimiento',base:4490,mensual:899},
-  premium:{nombre:'Premium',base:7490,mensual:1499}
+  esencial:{nombre:'Esencial',base:2300,mensual:460},
+  crecimiento:{nombre:'Crecimiento',base:5200,mensual:1040},
+  premium:{nombre:'Premium',base:8700,mensual:1740}
  }
 };
 function fmtPrecio(n,dec){return '$'+n.toLocaleString('es-MX',{minimumFractionDigits:dec,maximumFractionDigits:dec});}
 function paqueteREPAL(id){
- var p=REPAL.paquetes[id],total=p.base*(1+REPAL.iva),monT=p.mensual*(1+REPAL.iva);
- return {id:id,nombre:p.nombre,base:fmtPrecio(p.base,0),total:fmtPrecio(total,2),
-  anticipo:fmtPrecio(total/2,2),mensual:fmtPrecio(p.mensual,0),mensualTotal:fmtPrecio(monT,2),
-  linea:fmtPrecio(p.base,0)+' + IVA = '+fmtPrecio(total,2)+' · Anticipo '+fmtPrecio(total/2,2)};
+ var p=REPAL.paquetes[id],total=p.base,monT=p.mensual;
+ return {id:id,nombre:p.nombre,base:fmtPrecio(p.base,0),total:fmtPrecio(total,0),
+  anticipo:fmtPrecio(total/2,0),mensual:fmtPrecio(p.mensual,0),mensualTotal:fmtPrecio(monT,0),
+  linea:fmtPrecio(total,0)+' IVA incluido · Anticipo '+fmtPrecio(total/2,0)};
 }
 function waREPAL(msg){return 'https://wa.me/'+REPAL.whatsapp+'?text='+encodeURIComponent(msg);}
 function llenarPreciosYWhatsApp(){
@@ -1056,10 +1056,10 @@ function llenarPreciosYWhatsApp(){
  document.querySelectorAll('a[data-wa]').forEach(function(a){a.href=waREPAL(a.getAttribute('data-wa'));});
  document.querySelectorAll('a[data-wa-pack]').forEach(function(a){
   var p=paqueteREPAL(a.getAttribute('data-wa-pack'));
-  a.href=waREPAL('Hola REPAL Lab, me interesa el paquete '+p.nombre+' ('+p.base+' + IVA = '+p.total+'). ¿Me cuentan el siguiente paso?');});
+  a.href=waREPAL('Hola REPAL Lab, me interesa el paquete '+p.nombre+' ('+p.total+' IVA incluido'+'). ¿Me cuentan el siguiente paso?');});
 }
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "REPAL Lab", "slogan": "Explora. Elige. Estrena.", "description": "Páginas web profesionales para Negocios de Los Mochis. Tu Demo antes de decidir. Precios de Apertura más IVA, con Total y Anticipo claros.", "url": "https://pymedigitalmochis.github.io/", "image": "https://pymedigitalmochis.github.io/og-repal-lab.png", "telephone": "+52 668 162 2616", "address": {"@type": "PostalAddress", "addressLocality": "Los Mochis", "addressRegion": "Sinaloa", "addressCountry": "MX"}, "areaServed": {"@type": "City", "name": "Los Mochis"}, "sameAs": ["https://www.facebook.com/repallab"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "REPAL Lab", "slogan": "Explora. Elige. Estrena.", "description": "Páginas web profesionales para Negocios de Los Mochis. Tu Demo antes de decidir. Precios de Apertura cerrados, IVA incluido, con Anticipo claro.", "url": "https://pymedigitalmochis.github.io/", "image": "https://pymedigitalmochis.github.io/og-repal-lab.png", "telephone": "+52 668 162 2616", "address": {"@type": "PostalAddress", "addressLocality": "Los Mochis", "addressRegion": "Sinaloa", "addressCountry": "MX"}, "areaServed": {"@type": "City", "name": "Los Mochis"}, "sameAs": ["https://www.facebook.com/repallab"]}</script>
 <noscript><style>header .menu-btn,header .theme-btn{display:none!important}header nav.top{display:flex;position:static;width:auto;box-shadow:none;border:0;padding:0}.chat-panel,.chat-scrim,.nox-fab,.back-top{display:none!important}</style></noscript>
 
 <style id="homologacion-repal-lab">
@@ -1090,7 +1090,7 @@ a.cta:active,a.wa-pill:active,a.door-wa:active,button.giro:active{transform:tran
 <main id="contenido" class="wrap">
 <section class="hero" id="inicio"><div class="hero-grid"><div>
 <h1>Tu Negocio,<br>Presentado como<br>una Empresa <span class="hl">Grande!!</span></h1>
-<p class="lede">Página profesional para Negocios de Los Mochis, con tu Demo antes de decidir. Precio claro desde el inicio: Base más IVA, Total y Anticipo a la Vista.</p>
+<p class="lede">Página profesional para Negocios de Los Mochis, con tu Demo antes de decidir. Precio cerrado desde el inicio: IVA incluido y Anticipo a la Vista.</p>
 <div class="cta-row"><a class="cta" href="#paquetes">Armar mi Paquete</a><a class="cta alt wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20quiero%20ver%20la%20demo%20de%20mi%20negocio." data-wa="Hola REPAL Lab, quiero ver la demo de mi negocio."><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Pedir mi Demo</span></a></div>
 <p class="trust">Sin Compromiso · Primero ves tu Demo, luego decides</p></div>
 <button type="button" class="hero-side" id="noxHeroBtn" aria-haspopup="dialog" aria-controls="noxChat" aria-label="Abrir el Chat con Nox"><div class="nox-wrap"><div class="nox-sticker"><div class="nox-img" role="img" aria-label="Nox, el Búho Azul, Mascota de REPAL Lab"></div></div></div>
@@ -1106,42 +1106,42 @@ a.cta:active,a.wa-pill:active,a.door-wa:active,button.giro:active{transform:tran
 <div class="door"><div><span class="big" id="doorTitle">Citas por WhatsApp</span><small id="doorText">Servicios, Horarios y Ubicación en un solo Enlace.</small><div class="door-extra"><span class="door-label">Datos de Ejemplo · Reemplazables</span><ul class="door-services" id="doorServices"><li>Consulta General</li><li>Estudios</li><li>Citas Programadas</li></ul><dl class="door-facts"><div><dt>Horario de Ejemplo</dt><dd id="doorHours">Lunes a Sábado · 9:00 a 19:00</dd></div><div><dt>Zona de Ejemplo</dt><dd id="doorZone">Centro de Los Mochis · Cómo Llegar en un Toque</dd></div></dl><a class="door-wa" id="doorAction" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20tengo%20una%20cl%C3%ADnica%20y%20quiero%20ver%20mi%20demo.">Agendar Cita por WhatsApp</a><span class="door-note">Así se Verían los Datos Reales de tu Negocio: Servicios, Horario, Zona y Botón Directo.</span></div></div></div></div>
 <div class="street" aria-hidden="true"></div></div>
 <div class="giro-info"><div class="card"><h3 id="benefitTitle">Para tu Clínica</h3><p id="benefitText">Tus pacientes ven Servicios, Horarios y cómo llegar, y agendan por WhatsApp sin llamadas perdidas.</p></div>
-<div class="card"><h3>Paquete Sugerido</h3><p id="packText"><b class="sora">Esencial</b> · <span data-precio-linea="esencial">$1,990 + IVA = $2,308.40 · Anticipo $1,154.20</span></p><a class="cta wa-pill" id="giroWa" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20tengo%20una%20cl%C3%ADnica%20y%20quiero%20ver%20la%20demo%20de%20mi%20negocio." data-wa="Hola REPAL Lab, tengo una clínica y quiero ver la demo de mi negocio."><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Ver mi Demo</span></a></div></div>
-<div class="price-sign">Desde <span data-precio="esencial.base">$1,990</span> + IVA = <span data-precio="esencial.total">$2,308.40</span> · Anticipo 50%: <span data-precio="esencial.anticipo">$1,154.20</span></div></section>
+<div class="card"><h3>Paquete Sugerido</h3><p id="packText"><b class="sora">Esencial</b> · <span data-precio-linea="esencial">$2,300 IVA incluido · Anticipo $1,150</span></p><a class="cta wa-pill" id="giroWa" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20tengo%20una%20cl%C3%ADnica%20y%20quiero%20ver%20la%20demo%20de%20mi%20negocio." data-wa="Hola REPAL Lab, tengo una clínica y quiero ver la demo de mi negocio."><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Ver mi Demo</span></a></div></div>
+<div class="price-sign">Desde <span data-precio="esencial.total">$2,300</span> IVA incluido · Anticipo 50%: <span data-precio="esencial.anticipo">$1,150</span></div></section>
 
 <section id="paquetes"><span class="tag">Paquetes</span>
 <h2>Precios de Apertura, sin Letra Chica</h2>
-<p class="sub">Precio de Apertura para los primeros 3 Clientes con Anticipo. Precios más IVA. Plan Mensual Opcional. Dominio y Hospedaje a tu nombre, aparte.</p>
+<p class="sub">Precio de Apertura para los primeros 3 Clientes con Anticipo. Precios cerrados IVA incluido. Plan Mensual Opcional. Dominio y Hospedaje a tu nombre, aparte.</p>
 <div class="packs"><article class="pack"><h3>Esencial</h3><div class="founder">Precio de Apertura · Primeros 3 Clientes</div>
-        <div class="amount"><span data-precio="esencial.base">$1,990</span> <small>+ IVA</small></div><div class="total">Total <span data-precio="esencial.total">$2,308.40</span> MXN · Anticipo 50%: <span data-precio="esencial.anticipo">$1,154.20</span></div>
-        <ul><li>Página de una Vista, hasta 6 Secciones</li><li>Servicios, Horarios, Mapa y Botón de WhatsApp</li><li>Hasta 5 Preguntas frecuentes</li><li>SEO Local básico y Ficha de Google</li><li>1 ronda de Ajustes · Entrega 3–5 días hábiles</li></ul><p class="monthly">Plan Mensual Opcional: <span data-precio="esencial.mensual">$399</span> + IVA = <span data-precio="esencial.mensualTotal">$462.84</span>/mes. Sin plazo forzoso.</p>
-        <a class="cta wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20me%20interesa%20el%20paquete%20Esencial%20%28%241%2C990%20%2B%20IVA%20%3D%20%242%2C308.40%29.%20%C2%BFMe%20cuentan%20el%20siguiente%20paso%3F" data-wa-pack="esencial"><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Quiero el Esencial</span></a></article><article class="pack featured"><span class="rec">EL RECOMENDADO</span><h3>Crecimiento</h3><div class="founder">Precio de Apertura · Primeros 3 Clientes</div>
-        <div class="amount"><span data-precio="crecimiento.base">$4,490</span> <small>+ IVA</small></div><div class="total">Total <span data-precio="crecimiento.total">$5,208.40</span> MXN · Anticipo 50%: <span data-precio="crecimiento.anticipo">$2,604.20</span></div>
-        <ul><li>Hasta 10 Secciones</li><li>Catálogo o Menú de hasta 20 Productos con Pedidos por WhatsApp</li><li>Galería de hasta 12 Fotos de tu Negocio</li><li>Cotizador si aplica a tu Giro</li><li>2 rondas de Ajustes · Entrega 5–7 días hábiles</li></ul><p class="monthly">Plan Mensual Opcional: <span data-precio="crecimiento.mensual">$899</span> + IVA = <span data-precio="crecimiento.mensualTotal">$1,042.84</span>/mes. Sin plazo forzoso.</p>
-        <a class="cta wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20me%20interesa%20el%20paquete%20Crecimiento%20%28%244%2C490%20%2B%20IVA%20%3D%20%245%2C208.40%29.%20%C2%BFMe%20cuentan%20el%20siguiente%20paso%3F" data-wa-pack="crecimiento"><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Quiero el Crecimiento</span></a></article><article class="pack premium-pack"><h3>Premium</h3><div class="founder">Precio de Apertura · Primeros 3 Clientes</div>
-        <div class="amount"><span data-precio="premium.base">$7,490</span> <small>+ IVA</small></div><div class="total">Total <span data-precio="premium.total">$8,688.40</span> MXN · Anticipo 50%: <span data-precio="premium.anticipo">$4,344.20</span></div>
-        <ul><li>Secciones modulares a la medida de tu Giro</li><li>Catálogo de hasta 40 Productos</li><li>Calendario de contenido de 4 semanas</li><li>Capacitación breve para usar tu Página</li><li>3 rondas de Ajustes · Entrega 7–10 días hábiles</li></ul><p class="monthly">Plan Mensual Opcional: <span data-precio="premium.mensual">$1,499</span> + IVA = <span data-precio="premium.mensualTotal">$1,738.84</span>/mes. Sin plazo forzoso.</p>
-        <a class="cta wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20me%20interesa%20el%20paquete%20Premium%20%28%247%2C490%20%2B%20IVA%20%3D%20%248%2C688.40%29.%20%C2%BFMe%20cuentan%20el%20siguiente%20paso%3F" data-wa-pack="premium"><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Quiero el Premium</span></a></article></div>
+        <div class="amount"><span data-precio="esencial.total">$2,300</span> <small>IVA incluido</small></div><div class="total">Anticipo 50%: <span data-precio="esencial.anticipo">$1,150</span></div>
+        <ul><li>Página de una Vista, hasta 6 Secciones</li><li>Servicios, Horarios, Mapa y Botón de WhatsApp</li><li>Hasta 5 Preguntas frecuentes</li><li>SEO Local básico y Ficha de Google</li><li>1 ronda de Ajustes · Entrega 3–5 días hábiles</li></ul><p class="monthly">Plan Mensual Opcional: <span data-precio="esencial.mensualTotal">$460</span>/mes. Sin plazo forzoso.</p>
+        <a class="cta wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20me%20interesa%20el%20paquete%20Esencial%20%28%242%2C300%20IVA%20incluido%29.%20%C2%BFMe%20cuentan%20el%20siguiente%20paso%3F" data-wa-pack="esencial"><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Quiero el Esencial</span></a></article><article class="pack featured"><span class="rec">EL RECOMENDADO</span><h3>Crecimiento</h3><div class="founder">Precio de Apertura · Primeros 3 Clientes</div>
+        <div class="amount"><span data-precio="crecimiento.total">$5,200</span> <small>IVA incluido</small></div><div class="total">Anticipo 50%: <span data-precio="crecimiento.anticipo">$2,600</span></div>
+        <ul><li>Hasta 10 Secciones</li><li>Catálogo o Menú de hasta 20 Productos con Pedidos por WhatsApp</li><li>Galería de hasta 12 Fotos de tu Negocio</li><li>Cotizador si aplica a tu Giro</li><li>2 rondas de Ajustes · Entrega 5–7 días hábiles</li></ul><p class="monthly">Plan Mensual Opcional: <span data-precio="crecimiento.mensualTotal">$1,040</span>/mes. Sin plazo forzoso.</p>
+        <a class="cta wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20me%20interesa%20el%20paquete%20Crecimiento%20%28%245%2C200%20IVA%20incluido%29.%20%C2%BFMe%20cuentan%20el%20siguiente%20paso%3F" data-wa-pack="crecimiento"><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Quiero el Crecimiento</span></a></article><article class="pack premium-pack"><h3>Premium</h3><div class="founder">Precio de Apertura · Primeros 3 Clientes</div>
+        <div class="amount"><span data-precio="premium.total">$8,700</span> <small>IVA incluido</small></div><div class="total">Anticipo 50%: <span data-precio="premium.anticipo">$4,350</span></div>
+        <ul><li>Secciones modulares a la medida de tu Giro</li><li>Catálogo de hasta 40 Productos</li><li>Calendario de contenido de 4 semanas</li><li>Capacitación breve para usar tu Página</li><li>3 rondas de Ajustes · Entrega 7–10 días hábiles</li></ul><p class="monthly">Plan Mensual Opcional: <span data-precio="premium.mensualTotal">$1,740</span>/mes. Sin plazo forzoso.</p>
+        <a class="cta wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20me%20interesa%20el%20paquete%20Premium%20%28%248%2C700%20IVA%20incluido%29.%20%C2%BFMe%20cuentan%20el%20siguiente%20paso%3F" data-wa-pack="premium"><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Quiero el Premium</span></a></article></div>
 
 <h2 style="margin-top:36px">Arma tu Paquete</h2>
 <p class="sub">Elige Paquete y si quieres Plan Mensual. El Total se calcula aquí mismo y lo envías por WhatsApp.</p>
 <div class="config"><form id="configForm">
 <fieldset><legend>1 · PAQUETE</legend><div class="opts">
-<label class="opt"><input type="radio" name="pack" value="esencial" checked><span><b>Esencial</b><span data-precio-linea="esencial">$1,990 + IVA = $2,308.40 · Anticipo $1,154.20</span></span></label>
-<label class="opt"><input type="radio" name="pack" value="crecimiento"><span><b>Crecimiento</b><span data-precio-linea="crecimiento">$4,490 + IVA = $5,208.40 · Anticipo $2,604.20</span></span></label>
-<label class="opt"><input type="radio" name="pack" value="premium"><span><b>Premium</b><span data-precio-linea="premium">$7,490 + IVA = $8,688.40 · Anticipo $4,344.20</span></span></label>
+<label class="opt"><input type="radio" name="pack" value="esencial" checked><span><b>Esencial</b><span data-precio-linea="esencial">$2,300 IVA incluido · Anticipo $1,150</span></span></label>
+<label class="opt"><input type="radio" name="pack" value="crecimiento"><span><b>Crecimiento</b><span data-precio-linea="crecimiento">$5,200 IVA incluido · Anticipo $2,600</span></span></label>
+<label class="opt"><input type="radio" name="pack" value="premium"><span><b>Premium</b><span data-precio-linea="premium">$8,700 IVA incluido · Anticipo $4,350</span></span></label>
 </div></fieldset>
 <fieldset style="margin-top:16px"><legend>2 · PLAN MENSUAL (OPCIONAL)</legend><div class="opts">
 <label class="opt"><input type="radio" name="monthly" value="no" checked><span><b>Sin Plan Mensual</b><span>Tu Página queda tuya, sin pagos Mensuales.</span></span></label>
-<label class="opt"><input type="radio" name="monthly" value="si"><span><b>Con Plan Mensual</b><span id="monthlyHint">Esencial: $399 + IVA = $462.84/mes · sin plazo forzoso</span></span></label>
+<label class="opt"><input type="radio" name="monthly" value="si"><span><b>Con Plan Mensual</b><span id="monthlyHint">Esencial: $460 IVA incluido/mes · sin plazo forzoso</span></span></label>
 </div></fieldset></form>
 <div class="summary" aria-live="polite"><h3>Tu Resumen</h3>
 <div class="row"><span>Paquete</span><b id="sumPack">Esencial</b></div>
-<div class="row"><span>Base + IVA</span><span id="sumBase">$1,990 + IVA</span></div>
-<div class="row grand"><span>Total</span><span id="sumTotal">$2,308.40</span></div>
-<div class="row"><span>Anticipo 50%</span><span id="sumAnt">$1,154.20</span></div>
+<div class="row"><span>Precio Cerrado</span><span id="sumBase">$2,300 IVA incluido</span></div>
+<div class="row grand"><span>Total</span><span id="sumTotal">$2,300</span></div>
+<div class="row"><span>Anticipo 50%</span><span id="sumAnt">$1,150</span></div>
 <div class="row"><span>Mensual Opcional</span><span id="sumMon">Sin Plan</span></div>
-<a class="cta wa-pill" id="sumWa" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20arm%C3%A9%20mi%20paquete%3A%20Esencial%2C%20%241%2C990%20%2B%20IVA%20%3D%20%242%2C308.40%2C%20anticipo%20%241%2C154.20%2C%20sin%20plan%20mensual."><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Enviar por WhatsApp</span></a></div></div></section>
+<a class="cta wa-pill" id="sumWa" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20arm%C3%A9%20mi%20paquete%3A%20Esencial%2C%20%242%2C300%20IVA%20incluido%2C%20anticipo%20%241%2C150%2C%20sin%20plan%20mensual."><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Enviar por WhatsApp</span></a></div></div></section>
 
 <section id="demo"><span class="tag">Tu Demo</span>
 <h2>Primero Ves tu Demo. Luego Decides.</h2>
@@ -1157,7 +1157,7 @@ a.cta:active,a.wa-pill:active,a.door-wa:active,button.giro:active{transform:tran
 <h2>Lo que Todos Preguntan</h2>
 <div class="faq-grid">
 <details><summary>¿Qué No Incluye el Paquete?</summary><p>Tienda con pagos en línea, aplicaciones ni publicidad pagada; eso se cotiza aparte si lo necesitas. La Entrega corre desde el Anticipo y con tu contenido completo.</p></details>
-<details><summary>¿El Precio Ya Incluye IVA?</summary><p>Los Precios se anuncian más IVA y el Total va siempre junto: Esencial <span data-precio="esencial.base">$1,990</span> + IVA = <span data-precio="esencial.total">$2,308.40</span>. Sin sorpresas al final.</p></details>
+<details><summary>¿El Precio Ya Incluye IVA?</summary><p>Los Precios son cerrados e incluyen IVA: Esencial <span data-precio="esencial.total">$2,300</span> IVA incluido. Sin sorpresas al final.</p></details>
 <details><summary>¿Cuánto Pago para Empezar?</summary><p>El 50% de Anticipo sobre el Total. El resto al entregar. El Diseño de la Demo se transfiere al contratar.</p></details>
 <details><summary>¿La Página y el Dominio Son Míos?</summary><p>Sí. Dominio y Hospedaje se contratan a tu nombre, aprox. <span data-dominio="primerAno">$450</span> el primer año y <span data-dominio="renovacion">$950–$1,050</span> al renovar. No quedas amarrado al Estudio.</p></details>
 <details><summary>¿El Plan Mensual Es Obligatorio?</summary><p>No. Es Opcional, sin plazo forzoso, y se cancela con aviso escrito de 15 días.</p></details>
@@ -1169,7 +1169,7 @@ a.cta:active,a.wa-pill:active,a.door-wa:active,button.giro:active{transform:tran
 <div class="footer-col footer-brand"><div class="brand">REPAL LAB</div>
 <p>Laboratorio digital<br>Los Mochis, Sinaloa<br>Nox te acompaña en cada paso: primero ves tu Demo, luego decides.</p></div>
 <nav class="footer-col footer-nav" aria-label="Secciones del Pie"><h3 class="sora">Secciones</h3><a href="#inicio">Inicio</a><a href="#calle">Tu Giro</a><a href="#paquetes">Paquetes</a><a href="#demo">Tu Demo</a><a href="#preguntas">Preguntas</a></nav>
-<div class="footer-col footer-packs"><h3 class="sora">Paquetes de Apertura</h3><a href="#paquetes">Esencial <span><span data-precio="esencial.base">$1,990</span> + IVA</span></a><a href="#paquetes">Crecimiento <span><span data-precio="crecimiento.base">$4,490</span> + IVA</span></a><a href="#paquetes">Premium <span><span data-precio="premium.base">$7,490</span> + IVA</span></a><p>Plan Mensual Opcional, sin plazo forzoso.</p></div>
+<div class="footer-col footer-packs"><h3 class="sora">Paquetes de Apertura</h3><a href="#paquetes">Esencial <span>$2,300 IVA incluido</span></a><a href="#paquetes">Crecimiento <span>$5,200 IVA incluido</span></a><a href="#paquetes">Premium <span>$8,700 IVA incluido</span></a><p>Plan Mensual Opcional, sin plazo forzoso.</p></div>
 <div class="footer-col footer-contact"><a class="wa-pill" href="https://wa.me/526681622616?text=Hola%20REPAL%20Lab%2C%20quiero%20ver%20la%20demo%20de%20mi%20negocio." data-wa="Hola REPAL Lab, quiero ver la demo de mi negocio."><span class="wa-ico" aria-hidden="true"><svg viewBox="0 0 448 512" focusable="false" aria-hidden="true"><use href="#icono-whatsapp"/></svg></span><span>Pedir mi Demo por WhatsApp</span></a></div>
 <p class="footer-legal">© 2026 REPAL Lab.</p>
 </div></footer>
@@ -1218,12 +1218,12 @@ function updateConfig(){
  var p=paqueteREPAL(document.querySelector("input[name=pack]:checked").value);
  var withMon=document.querySelector("input[name=monthly]:checked").value==="si";
  document.getElementById("sumPack").textContent=p.nombre;
- document.getElementById("sumBase").textContent=p.base+" + IVA";
+ document.getElementById("sumBase").textContent=p.total+" IVA incluido";
  document.getElementById("sumTotal").textContent=p.total;
  document.getElementById("sumAnt").textContent=p.anticipo;
- document.getElementById("sumMon").textContent=withMon?p.mensual+" + IVA = "+p.mensualTotal+"/mes":"Sin Plan";
- document.getElementById("monthlyHint").textContent=p.nombre+": "+p.mensual+" + IVA = "+p.mensualTotal+"/mes · sin plazo forzoso";
- var msg="Hola REPAL Lab, armé mi paquete: "+p.nombre+", "+p.base+" + IVA = "+p.total+", anticipo "+p.anticipo+(withMon?", con plan mensual "+p.mensual+" + IVA = "+p.mensualTotal+"/mes.":", sin plan mensual.");
+ document.getElementById("sumMon").textContent=withMon?p.mensualTotal+" IVA incluido/mes":"Sin Plan";
+ document.getElementById("monthlyHint").textContent=p.nombre+": "+p.mensualTotal+" IVA incluido/mes · sin plazo forzoso";
+ var msg="Hola REPAL Lab, armé mi paquete: "+p.nombre+", "+p.total+" IVA incluido+", anticipo "+p.anticipo+(withMon?", con plan mensual "+p.mensualTotal+" IVA incluido/mes.":", sin plan mensual.");
  document.getElementById("sumWa").href=waREPAL(msg);
 }
 document.getElementById("configForm").addEventListener("change",updateConfig);
@@ -1268,7 +1268,7 @@ updateConfig();
   if(!left.length&&!closed){
    closed=true;
    var g=GIROCHAT[covered.giro],pk=paqueteREPAL(g.packId);
-   wa.href=waREPAL(g.m+' Me interesa el paquete '+pk.nombre+' ('+pk.base+' + IVA = '+pk.total+', anticipo '+pk.anticipo+'). ¿Me preparan mi demo?');
+   wa.href=waREPAL(g.m+' Me interesa el paquete '+pk.nombre+' ('+pk.total+' IVA incluido'+', anticipo '+pk.anticipo+'). ¿Me preparan mi demo?');
    wa.textContent='Pedir mi Demo por WhatsApp';
    addMsg(ben('ya viste Precio, Demo y Plan Mensual sin vueltas.')+'<br><strong>Cierre:</strong> pide tu Demo por WhatsApp, la ves en una Llamada corta y solo si te convence apartas tu Precio de Apertura —primeros 3 Clientes— con el Anticipo de '+pk.anticipo+'. Sin presión: primero la ves, luego decides.',false,true);
   }
@@ -1282,13 +1282,13 @@ updateConfig();
    covered.giro=c;
    var g=GIROCHAT[c],pk=paqueteREPAL(g.packId);
    wa.href=waREPAL(g.m);
-   addMsg(ben(g.beneficio)+'<br>Para tu Giro te conviene <strong>'+pk.nombre+'</strong>: '+pk.base+' + IVA = '+pk.total+', Anticipo '+pk.anticipo+'.'+cta('revisa Precios, Demo o Plan Mensual aquí abajo, o pide tu Demo por WhatsApp y la ves antes de pagar.'),false,true);
+   addMsg(ben(g.beneficio)+'<br>Para tu Giro te conviene <strong>'+pk.nombre+'</strong>: '+pk.total+' IVA incluido'+', Anticipo '+pk.anticipo+'.'+cta('revisa Precios, Demo o Plan Mensual aquí abajo, o pide tu Demo por WhatsApp y la ves antes de pagar.'),false,true);
    nextChips();
   }
   else if(c==='Precios'){
    covered[c]=true;
    var g2=GIROCHAT[covered.giro],pk2=paqueteREPAL(g2.packId);
-   addMsg(ben('sabes la inversión completa desde el inicio, sin letra chica.')+'<br>Para tu Giro, <strong>'+pk2.nombre+'</strong> en Precio de Apertura: '+pk2.base+' + IVA = <strong>'+pk2.total+' Total</strong>. Empiezas con Anticipo de '+pk2.anticipo+' y el resto al entregar. Es para los primeros 3 Clientes con Anticipo. Dominio y Hospedaje van a tu nombre, aparte: aprox. '+fmtPrecio(REPAL.dominio.primerAno,0)+' el primer año.'+cta('pide tu Demo por WhatsApp; si te convence, apartas ese Precio con el Anticipo. Verla no te cuesta.'),false,true);
+   addMsg(ben('sabes la inversión completa desde el inicio, sin letra chica.')+'<br>Para tu Giro, <strong>'+pk2.nombre+'</strong> en Precio de Apertura: '+<strong>'+pk2.total+' IVA incluido</strong>. Empiezas con Anticipo de '+pk2.anticipo+' y el resto al entregar. Es para los primeros 3 Clientes con Anticipo. Dominio y Hospedaje van a tu nombre, aparte: aprox. '+fmtPrecio(REPAL.dominio.primerAno,0)+' el primer año.'+cta('pide tu Demo por WhatsApp; si te convence, apartas ese Precio con el Anticipo. Verla no te cuesta.'),false,true);
    nextChips();
   }
   else if(c==='¿Cómo Es la Demo?'){
@@ -1300,7 +1300,7 @@ updateConfig();
   else if(c==='Plan Mensual'){
    covered[c]=true;
    var g4=GIROCHAT[covered.giro],pk4=paqueteREPAL(g4.packId);
-   addMsg(ben('tu Página queda cuidada y actualizada sin que tú persigas cambios.')+'<br>Con '+pk4.nombre+' es <strong>Opcional</strong>: '+pk4.mensual+' + IVA = '+pk4.mensualTotal+'/mes, sin plazo forzoso y cancelable con aviso escrito de 15 días. Incluye '+MON_INCLUYE[g4.packId]+'. No incluye rediseños ni secciones nuevas, Tienda con pagos en línea, publicidad pagada ni soporte 24/7; eso se cotiza aparte si lo necesitas. Tu Página es tuya aunque no lo tomes.'+cta('empieza por tu Demo; el Plan Mensual lo decides después, ya con tu Página vista.'),false,true);
+   addMsg(ben('tu Página queda cuidada y actualizada sin que tú persigas cambios.')+'<br>Con '+pk4.nombre+' es <strong>Opcional</strong>: '+pk4.mensualTotal+' IVA incluido+'/mes, sin plazo forzoso y cancelable con aviso escrito de 15 días. Incluye '+MON_INCLUYE[g4.packId]+'. No incluye rediseños ni secciones nuevas, Tienda con pagos en línea, publicidad pagada ni soporte 24/7; eso se cotiza aparte si lo necesitas. Tu Página es tuya aunque no lo tomes.'+cta('empieza por tu Demo; el Plan Mensual lo decides después, ya con tu Página vista.'),false,true);
    nextChips();
   }
   
