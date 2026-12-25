@@ -1,4 +1,0 @@
-# Autor: Raúl Eduardo Palmero · Creador: Raúl Eduardo Palmero · Productor: REPAL Lab · Copyright: © 2026 Raúl Eduardo Palmero · REPAL Lab
-User-agent: *
-Allow: /
-Sitemap: https://pymedigitalmochis.github.io/sitemap.xml
