@@ -1,4 +1,4 @@
-:HL["/niveles/nivel-2/_next/static/chunks/34qwxj6fnxw2l.css","style"]
+:HL["/niveles/nivel-2/assets/static/chunks/34qwxj6fnxw2l.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"en","h":96,"c":"$Q2"}]]
 0:{"b":"bTz3o3kCh9WHjXGYmi4B-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
