@@ -1,5 +1,0 @@
-:HL["/niveles/nivel-2/assets/static/chunks/34qwxj6fnxw2l.css","style"]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":"cuanto-cuesta-una-pagina-web","h":96,"c":"$Q3"}]]
-1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"bTz3o3kCh9WHjXGYmi4B-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
